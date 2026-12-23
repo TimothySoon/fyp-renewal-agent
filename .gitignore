@@ -1,0 +1,27 @@
+# secrets
+.env
+secrets/
+*credentials*.json
+*token*.json
+
+# data
+*.db*
+*.xlsx
+*.csv
+*.log
+
+# made by tools
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+.cache/
+dist/
+.idea/
+.claude/
+.impeccable/
+CLAUDE.local.md
+
+# private
+/Jobs/
+/Resume/
