@@ -1,0 +1,902 @@
+[
+ {
+  "id": 1,
+  "text": "Yes, please go ahead and renew my SolarPro policy for another year.",
+  "expected_intent": "renewal_agreement",
+  "language": "en"
+ },
+ {
+  "id": 2,
+  "text": "Renew it. Same plan as before is fine.",
+  "expected_intent": "renewal_agreement",
+  "language": "en"
+ },
+ {
+  "id": 3,
+  "text": "Thanks for the reminder. I'd like to continue the cover.",
+  "expected_intent": "renewal_agreement",
+  "language": "en"
+ },
+ {
+  "id": 4,
+  "text": "Please proceed with the renewal. I'll pay once you send the invoice.",
+  "expected_intent": "renewal_agreement",
+  "language": "en"
+ },
+ {
+  "id": 5,
+  "text": "Confirmed, renew for 2027.",
+  "expected_intent": "renewal_agreement",
+  "language": "en"
+ },
+ {
+  "id": 6,
+  "text": "All good on my side, keep the policy running.",
+  "expected_intent": "renewal_agreement",
+  "language": "en"
+ },
+ {
+  "id": 7,
+  "text": "We are happy with the current cover, so please renew it.",
+  "expected_intent": "renewal_agreement",
+  "language": "en"
+ },
+ {
+  "id": 8,
+  "text": "Go ahead.",
+  "expected_intent": "renewal_agreement",
+  "language": "en"
+ },
+ {
+  "id": 9,
+  "text": "Sure, renew the same policy for my house in Shah Alam.",
+  "expected_intent": "renewal_agreement",
+  "language": "en"
+ },
+ {
+  "id": 10,
+  "text": "好的，请帮我续保，跟去年一样。",
+  "expected_intent": "renewal_agreement",
+  "language": "zh"
+ },
+ {
+  "id": 11,
+  "text": "我确认续保，谢谢提醒。",
+  "expected_intent": "renewal_agreement",
+  "language": "zh"
+ },
+ {
+  "id": 12,
+  "text": "请继续帮我续这份太阳能保险。",
+  "expected_intent": "renewal_agreement",
+  "language": "zh"
+ },
+ {
+  "id": 13,
+  "text": "没问题，照旧续一年。",
+  "expected_intent": "renewal_agreement",
+  "language": "zh"
+ },
+ {
+  "id": 14,
+  "text": "可以，麻烦帮我办理续保手续。",
+  "expected_intent": "renewal_agreement",
+  "language": "zh"
+ },
+ {
+  "id": 15,
+  "text": "同意续保，发票寄给我就行。",
+  "expected_intent": "renewal_agreement",
+  "language": "zh"
+ },
+ {
+  "id": 16,
+  "text": "我们家决定继续投保，请安排。",
+  "expected_intent": "renewal_agreement",
+  "language": "zh"
+ },
+ {
+  "id": 17,
+  "text": "续吧，计划不用改。",
+  "expected_intent": "renewal_agreement",
+  "language": "zh"
+ },
+ {
+  "id": 18,
+  "text": "Ya, sila sambung polisi saya untuk tahun depan.",
+  "expected_intent": "renewal_agreement",
+  "language": "ms"
+ },
+ {
+  "id": 19,
+  "text": "Saya setuju untuk renew, pelan sama macam tahun lepas.",
+  "expected_intent": "renewal_agreement",
+  "language": "ms"
+ },
+ {
+  "id": 20,
+  "text": "Terima kasih atas peringatan. Sila teruskan pembaharuan.",
+  "expected_intent": "renewal_agreement",
+  "language": "ms"
+ },
+ {
+  "id": 21,
+  "text": "Boleh renew seperti biasa.",
+  "expected_intent": "renewal_agreement",
+  "language": "ms"
+ },
+ {
+  "id": 22,
+  "text": "Saya mahu teruskan perlindungan ini, tolong proses.",
+  "expected_intent": "renewal_agreement",
+  "language": "ms"
+ },
+ {
+  "id": 23,
+  "text": "Okay, sambung je polisi tu.",
+  "expected_intent": "renewal_agreement",
+  "language": "ms"
+ },
+ {
+  "id": 24,
+  "text": "Sila perbaharui polisi SolarPro saya. Terima kasih.",
+  "expected_intent": "renewal_agreement",
+  "language": "ms"
+ },
+ {
+  "id": 25,
+  "text": "Kami setuju untuk sambung insurans panel solar ini.",
+  "expected_intent": "renewal_agreement",
+  "language": "ms"
+ },
+ {
+  "id": 26,
+  "text": "Please don't renew. We sold the house last month.",
+  "expected_intent": "renewal_decline",
+  "language": "en"
+ },
+ {
+  "id": 27,
+  "text": "I won't be renewing this year, thanks.",
+  "expected_intent": "renewal_decline",
+  "language": "en"
+ },
+ {
+  "id": 28,
+  "text": "The solar panels were removed during the roof repair, so I no longer need the cover.",
+  "expected_intent": "renewal_decline",
+  "language": "en"
+ },
+ {
+  "id": 29,
+  "text": "Cancel the renewal please. I've decided to stop the insurance.",
+  "expected_intent": "renewal_decline",
+  "language": "en"
+ },
+ {
+  "id": 30,
+  "text": "No thanks, not interested in continuing.",
+  "expected_intent": "renewal_decline",
+  "language": "en"
+ },
+ {
+  "id": 31,
+  "text": "We are moving overseas for good, so please let the policy lapse.",
+  "expected_intent": "renewal_decline",
+  "language": "en"
+ },
+ {
+  "id": 32,
+  "text": "My company will insure the system under a group policy now, so I don't need this one.",
+  "expected_intent": "renewal_decline",
+  "language": "en"
+ },
+ {
+  "id": 33,
+  "text": "Do not renew. The system has been decommissioned.",
+  "expected_intent": "renewal_decline",
+  "language": "en"
+ },
+ {
+  "id": 34,
+  "text": "I'd rather not continue the policy, please close it at expiry.",
+  "expected_intent": "renewal_decline",
+  "language": "en"
+ },
+ {
+  "id": 35,
+  "text": "不用续保了，房子上个月卖掉了。",
+  "expected_intent": "renewal_decline",
+  "language": "zh"
+ },
+ {
+  "id": 36,
+  "text": "今年不续了，谢谢。",
+  "expected_intent": "renewal_decline",
+  "language": "zh"
+ },
+ {
+  "id": 37,
+  "text": "太阳能板已经拆掉了，不需要这份保险了。",
+  "expected_intent": "renewal_decline",
+  "language": "zh"
+ },
+ {
+  "id": 38,
+  "text": "请不要帮我续保，我决定不再投保。",
+  "expected_intent": "renewal_decline",
+  "language": "zh"
+ },
+ {
+  "id": 39,
+  "text": "我们搬家了，新房子没有装太阳能板，这份保单到期就停吧。",
+  "expected_intent": "renewal_decline",
+  "language": "zh"
+ },
+ {
+  "id": 40,
+  "text": "不需要了，到期后取消。",
+  "expected_intent": "renewal_decline",
+  "language": "zh"
+ },
+ {
+  "id": 41,
+  "text": "谢谢，但我不打算继续这份保险。",
+  "expected_intent": "renewal_decline",
+  "language": "zh"
+ },
+ {
+  "id": 42,
+  "text": "别续了，系统已经报废。",
+  "expected_intent": "renewal_decline",
+  "language": "zh"
+ },
+ {
+  "id": 43,
+  "text": "Tak nak renew, rumah dah jual.",
+  "expected_intent": "renewal_decline",
+  "language": "ms"
+ },
+ {
+  "id": 44,
+  "text": "Saya tidak mahu memperbaharui polisi ini tahun ini.",
+  "expected_intent": "renewal_decline",
+  "language": "ms"
+ },
+ {
+  "id": 45,
+  "text": "Panel solar dah dibuang masa baiki bumbung, jadi tak perlu insurans lagi.",
+  "expected_intent": "renewal_decline",
+  "language": "ms"
+ },
+ {
+  "id": 46,
+  "text": "Tolong batalkan pembaharuan, saya nak berhenti.",
+  "expected_intent": "renewal_decline",
+  "language": "ms"
+ },
+ {
+  "id": 47,
+  "text": "Terima kasih, tapi saya tak berminat untuk sambung.",
+  "expected_intent": "renewal_decline",
+  "language": "ms"
+ },
+ {
+  "id": 48,
+  "text": "Kami dah pindah ke rumah baru tanpa panel solar. Biar polisi tamat sahaja.",
+  "expected_intent": "renewal_decline",
+  "language": "ms"
+ },
+ {
+  "id": 49,
+  "text": "Tak perlu sambung, sistem dah rosak dan tak digunakan lagi.",
+  "expected_intent": "renewal_decline",
+  "language": "ms"
+ },
+ {
+  "id": 50,
+  "text": "Jangan perbaharui polisi saya.",
+  "expected_intent": "renewal_decline",
+  "language": "ms"
+ },
+ {
+  "id": 51,
+  "text": "Please renew, but update my mailing address to 12 Jalan Mawar, Klang.",
+  "expected_intent": "special_case_change",
+  "language": "en"
+ },
+ {
+  "id": 52,
+  "text": "I added six more panels last month, can you increase the system capacity on the policy?",
+  "expected_intent": "special_case_change",
+  "language": "en"
+ },
+ {
+  "id": 53,
+  "text": "Can we upgrade from Plan 2 to Plan 3 at renewal?",
+  "expected_intent": "special_case_change",
+  "language": "en"
+ },
+ {
+  "id": 54,
+  "text": "We installed a new battery storage unit. Please add it to the cover.",
+  "expected_intent": "special_case_change",
+  "language": "en"
+ },
+ {
+  "id": 55,
+  "text": "Renew, but change the named insured to my wife.",
+  "expected_intent": "special_case_change",
+  "language": "en"
+ },
+ {
+  "id": 56,
+  "text": "I'd like to switch the insurer to TMI for the next term.",
+  "expected_intent": "special_case_change",
+  "language": "en"
+ },
+ {
+  "id": 57,
+  "text": "Please lower the sum insured to RM 30,000.",
+  "expected_intent": "special_case_change",
+  "language": "en"
+ },
+ {
+  "id": 58,
+  "text": "Our inverter was replaced with a 10 kW unit, please update the details before renewing.",
+  "expected_intent": "special_case_change",
+  "language": "en"
+ },
+ {
+  "id": 59,
+  "text": "Downgrade me to the basic plan please, the premium is a bit high for us.",
+  "expected_intent": "special_case_change",
+  "language": "en"
+ },
+ {
+  "id": 60,
+  "text": "可以续保，但请把地址改成巴生玛瓦路12号。",
+  "expected_intent": "special_case_change",
+  "language": "zh"
+ },
+ {
+  "id": 61,
+  "text": "我上个月多装了六块板，请更新保单上的系统容量。",
+  "expected_intent": "special_case_change",
+  "language": "zh"
+ },
+ {
+  "id": 62,
+  "text": "续保的时候可以从计划2升级到计划3吗？",
+  "expected_intent": "special_case_change",
+  "language": "zh"
+ },
+ {
+  "id": 63,
+  "text": "我们装了新的储能电池，请加进保障里。",
+  "expected_intent": "special_case_change",
+  "language": "zh"
+ },
+ {
+  "id": 64,
+  "text": "请把受保人名字改成我太太。",
+  "expected_intent": "special_case_change",
+  "language": "zh"
+ },
+ {
+  "id": 65,
+  "text": "下一期我想换成TMI保险公司。",
+  "expected_intent": "special_case_change",
+  "language": "zh"
+ },
+ {
+  "id": 66,
+  "text": "请把保额调低到三万令吉。",
+  "expected_intent": "special_case_change",
+  "language": "zh"
+ },
+ {
+  "id": 67,
+  "text": "逆变器换了新的，续保前请帮我更新资料。",
+  "expected_intent": "special_case_change",
+  "language": "zh"
+ },
+ {
+  "id": 68,
+  "text": "Boleh renew, tapi tolong tukar alamat surat-menyurat saya.",
+  "expected_intent": "special_case_change",
+  "language": "ms"
+ },
+ {
+  "id": 69,
+  "text": "Saya tambah enam panel lagi, sila kemas kini kapasiti sistem dalam polisi.",
+  "expected_intent": "special_case_change",
+  "language": "ms"
+ },
+ {
+  "id": 70,
+  "text": "Nak naik taraf dari Pelan 2 ke Pelan 3 masa pembaharuan.",
+  "expected_intent": "special_case_change",
+  "language": "ms"
+ },
+ {
+  "id": 71,
+  "text": "Kami pasang bateri baru, tolong masukkan dalam perlindungan.",
+  "expected_intent": "special_case_change",
+  "language": "ms"
+ },
+ {
+  "id": 72,
+  "text": "Sila tukar nama pemegang polisi kepada isteri saya.",
+  "expected_intent": "special_case_change",
+  "language": "ms"
+ },
+ {
+  "id": 73,
+  "text": "Tahun depan saya nak tukar syarikat insurans ke TMI.",
+  "expected_intent": "special_case_change",
+  "language": "ms"
+ },
+ {
+  "id": 74,
+  "text": "Tolong kurangkan jumlah diinsuranskan kepada RM30,000.",
+  "expected_intent": "special_case_change",
+  "language": "ms"
+ },
+ {
+  "id": 75,
+  "text": "Inverter dah ditukar baru, sila kemas kini butiran sebelum sambung.",
+  "expected_intent": "special_case_change",
+  "language": "ms"
+ },
+ {
+  "id": 76,
+  "text": "How much is the premium this year?",
+  "expected_intent": "special_case_query",
+  "language": "en"
+ },
+ {
+  "id": 77,
+  "text": "Does the policy cover damage from lightning strikes?",
+  "expected_intent": "special_case_query",
+  "language": "en"
+ },
+ {
+  "id": 78,
+  "text": "I made a claim in March. Will that affect my renewal price?",
+  "expected_intent": "special_case_query",
+  "language": "en"
+ },
+ {
+  "id": 79,
+  "text": "Can I pay by instalments?",
+  "expected_intent": "special_case_query",
+  "language": "en"
+ },
+ {
+  "id": 80,
+  "text": "What is excluded under this plan? I want to check before I decide.",
+  "expected_intent": "special_case_query",
+  "language": "en"
+ },
+ {
+  "id": 81,
+  "text": "Why did the premium go up compared with last year?",
+  "expected_intent": "special_case_query",
+  "language": "en"
+ },
+ {
+  "id": 82,
+  "text": "Is theft of panels covered?",
+  "expected_intent": "special_case_query",
+  "language": "en"
+ },
+ {
+  "id": 83,
+  "text": "noted",
+  "expected_intent": "special_case_query",
+  "language": "en"
+ },
+ {
+  "id": 84,
+  "text": "Who do I contact if a panel cracks during a storm?",
+  "expected_intent": "special_case_query",
+  "language": "en"
+ },
+ {
+  "id": 85,
+  "text": "今年的保费是多少？",
+  "expected_intent": "special_case_query",
+  "language": "zh"
+ },
+ {
+  "id": 86,
+  "text": "这份保险保雷击损坏吗？",
+  "expected_intent": "special_case_query",
+  "language": "zh"
+ },
+ {
+  "id": 87,
+  "text": "我三月份有索赔过，会影响续保价格吗？",
+  "expected_intent": "special_case_query",
+  "language": "zh"
+ },
+ {
+  "id": 88,
+  "text": "可以分期付款吗？",
+  "expected_intent": "special_case_query",
+  "language": "zh"
+ },
+ {
+  "id": 89,
+  "text": "为什么保费比去年贵？",
+  "expected_intent": "special_case_query",
+  "language": "zh"
+ },
+ {
+  "id": 90,
+  "text": "太阳能板被偷了有赔吗？",
+  "expected_intent": "special_case_query",
+  "language": "zh"
+ },
+ {
+  "id": 91,
+  "text": "收到。",
+  "expected_intent": "special_case_query",
+  "language": "zh"
+ },
+ {
+  "id": 92,
+  "text": "如果暴风雨把板打裂了，我要找谁？",
+  "expected_intent": "special_case_query",
+  "language": "zh"
+ },
+ {
+  "id": 93,
+  "text": "Berapa premium untuk tahun ini?",
+  "expected_intent": "special_case_query",
+  "language": "ms"
+ },
+ {
+  "id": 94,
+  "text": "Polisi ni lindungi kerosakan akibat petir tak?",
+  "expected_intent": "special_case_query",
+  "language": "ms"
+ },
+ {
+  "id": 95,
+  "text": "Saya ada buat tuntutan bulan Mac, adakah ia akan jejaskan harga pembaharuan?",
+  "expected_intent": "special_case_query",
+  "language": "ms"
+ },
+ {
+  "id": 96,
+  "text": "Boleh bayar secara ansuran?",
+  "expected_intent": "special_case_query",
+  "language": "ms"
+ },
+ {
+  "id": 97,
+  "text": "Kenapa premium naik berbanding tahun lepas?",
+  "expected_intent": "special_case_query",
+  "language": "ms"
+ },
+ {
+  "id": 98,
+  "text": "Kalau panel kena curi, boleh claim ke?",
+  "expected_intent": "special_case_query",
+  "language": "ms"
+ },
+ {
+  "id": 99,
+  "text": "Dah terima email.",
+  "expected_intent": "special_case_query",
+  "language": "ms"
+ },
+ {
+  "id": 100,
+  "text": "Siapa saya perlu hubungi kalau panel retak masa ribut?",
+  "expected_intent": "special_case_query",
+  "language": "ms"
+ },
+ {
+  "id": 101,
+  "text": "Let me think about it and I'll get back to you next week.",
+  "expected_intent": "renewal_defer",
+  "language": "en"
+ },
+ {
+  "id": 102,
+  "text": "I need to discuss this with my husband first. Will reply soon.",
+  "expected_intent": "renewal_defer",
+  "language": "en"
+ },
+ {
+  "id": 103,
+  "text": "Can you give me until the end of the month to decide?",
+  "expected_intent": "renewal_defer",
+  "language": "en"
+ },
+ {
+  "id": 104,
+  "text": "I'm travelling now, I'll look at this when I'm back.",
+  "expected_intent": "renewal_defer",
+  "language": "en"
+ },
+ {
+  "id": 105,
+  "text": "Not sure yet, still comparing with another agent's offer.",
+  "expected_intent": "renewal_defer",
+  "language": "en"
+ },
+ {
+  "id": 106,
+  "text": "Please remind me again in two weeks.",
+  "expected_intent": "renewal_defer",
+  "language": "en"
+ },
+ {
+  "id": 107,
+  "text": "I'll decide after I get my bonus in January.",
+  "expected_intent": "renewal_defer",
+  "language": "en"
+ },
+ {
+  "id": 108,
+  "text": "Busy this week. Will confirm later.",
+  "expected_intent": "renewal_defer",
+  "language": "en"
+ },
+ {
+  "id": 109,
+  "text": "Haven't made up my mind, give me a few days.",
+  "expected_intent": "renewal_defer",
+  "language": "en"
+ },
+ {
+  "id": 110,
+  "text": "让我考虑一下，下个星期再回复你。",
+  "expected_intent": "renewal_defer",
+  "language": "zh"
+ },
+ {
+  "id": 111,
+  "text": "我要先跟家人商量，晚点回复。",
+  "expected_intent": "renewal_defer",
+  "language": "zh"
+ },
+ {
+  "id": 112,
+  "text": "可以给我到月底再决定吗？",
+  "expected_intent": "renewal_defer",
+  "language": "zh"
+ },
+ {
+  "id": 113,
+  "text": "我现在在国外，回来再处理。",
+  "expected_intent": "renewal_defer",
+  "language": "zh"
+ },
+ {
+  "id": 114,
+  "text": "还没决定，正在比较其他公司的报价。",
+  "expected_intent": "renewal_defer",
+  "language": "zh"
+ },
+ {
+  "id": 115,
+  "text": "两个星期后再提醒我吧。",
+  "expected_intent": "renewal_defer",
+  "language": "zh"
+ },
+ {
+  "id": 116,
+  "text": "等我一月份拿到花红再决定。",
+  "expected_intent": "renewal_defer",
+  "language": "zh"
+ },
+ {
+  "id": 117,
+  "text": "这几天比较忙，迟些再确认。",
+  "expected_intent": "renewal_defer",
+  "language": "zh"
+ },
+ {
+  "id": 118,
+  "text": "Bagi saya fikir dulu, minggu depan saya balas.",
+  "expected_intent": "renewal_defer",
+  "language": "ms"
+ },
+ {
+  "id": 119,
+  "text": "Saya kena bincang dengan suami dulu, nanti saya maklumkan.",
+  "expected_intent": "renewal_defer",
+  "language": "ms"
+ },
+ {
+  "id": 120,
+  "text": "Boleh beri saya masa sampai hujung bulan untuk buat keputusan?",
+  "expected_intent": "renewal_defer",
+  "language": "ms"
+ },
+ {
+  "id": 121,
+  "text": "Saya sedang bercuti di luar negara, nanti balik saya uruskan.",
+  "expected_intent": "renewal_defer",
+  "language": "ms"
+ },
+ {
+  "id": 122,
+  "text": "Belum pasti lagi, masih bandingkan dengan tawaran lain.",
+  "expected_intent": "renewal_defer",
+  "language": "ms"
+ },
+ {
+  "id": 123,
+  "text": "Tolong ingatkan saya semula dalam dua minggu.",
+  "expected_intent": "renewal_defer",
+  "language": "ms"
+ },
+ {
+  "id": 124,
+  "text": "Saya akan buat keputusan selepas dapat bonus bulan Januari.",
+  "expected_intent": "renewal_defer",
+  "language": "ms"
+ },
+ {
+  "id": 125,
+  "text": "Minggu ni sibuk sikit, nanti saya sahkan.",
+  "expected_intent": "renewal_defer",
+  "language": "ms"
+ },
+ {
+  "id": 126,
+  "text": "Thank you for your email. I am out of the office until 5 January with limited access to email.",
+  "expected_intent": "auto_reply",
+  "language": "en"
+ },
+ {
+  "id": 127,
+  "text": "This is an automatic reply. Your message has been received and will be answered within 3 working days.",
+  "expected_intent": "auto_reply",
+  "language": "en"
+ },
+ {
+  "id": 128,
+  "text": "I am currently on annual leave and will respond upon my return.",
+  "expected_intent": "auto_reply",
+  "language": "en"
+ },
+ {
+  "id": 129,
+  "text": "Delivery has failed to these recipients: the recipient's mailbox is full.",
+  "expected_intent": "auto_reply",
+  "language": "en"
+ },
+ {
+  "id": 130,
+  "text": "This mailbox is not monitored. Please do not reply to this email.",
+  "expected_intent": "auto_reply",
+  "language": "en"
+ },
+ {
+  "id": 131,
+  "text": "Auto-reply: I'm away on a business trip until next Wednesday. For urgent matters, call my assistant.",
+  "expected_intent": "auto_reply",
+  "language": "en"
+ },
+ {
+  "id": 132,
+  "text": "Out of office: Back on Monday.",
+  "expected_intent": "auto_reply",
+  "language": "en"
+ },
+ {
+  "id": 133,
+  "text": "Thank you for contacting us. Our office is closed for the holidays and will reopen on 2 January.",
+  "expected_intent": "auto_reply",
+  "language": "en"
+ },
+ {
+  "id": 134,
+  "text": "Automatic reply: I have left the company. Please update your records.",
+  "expected_intent": "auto_reply",
+  "language": "en"
+ },
+ {
+  "id": 135,
+  "text": "感谢您的来信。本人休假中，1月5日回办公室后再回复。",
+  "expected_intent": "auto_reply",
+  "language": "zh"
+ },
+ {
+  "id": 136,
+  "text": "这是一封自动回复邮件，您的邮件已收到，我们将在三个工作日内回复。",
+  "expected_intent": "auto_reply",
+  "language": "zh"
+ },
+ {
+  "id": 137,
+  "text": "本人正在年假，回来后会尽快处理。",
+  "expected_intent": "auto_reply",
+  "language": "zh"
+ },
+ {
+  "id": 138,
+  "text": "邮件发送失败：收件人邮箱已满。",
+  "expected_intent": "auto_reply",
+  "language": "zh"
+ },
+ {
+  "id": 139,
+  "text": "此邮箱无人查看，请勿回复。",
+  "expected_intent": "auto_reply",
+  "language": "zh"
+ },
+ {
+  "id": 140,
+  "text": "自动回复：我出差到下星期三，急事请联系我的助理。",
+  "expected_intent": "auto_reply",
+  "language": "zh"
+ },
+ {
+  "id": 141,
+  "text": "不在办公室，星期一回来。",
+  "expected_intent": "auto_reply",
+  "language": "zh"
+ },
+ {
+  "id": 142,
+  "text": "春节期间公司休息，2月10日恢复上班。此为系统自动回复。",
+  "expected_intent": "auto_reply",
+  "language": "zh"
+ },
+ {
+  "id": 143,
+  "text": "Terima kasih atas e-mel anda. Saya sedang bercuti dan akan kembali pada 5 Januari.",
+  "expected_intent": "auto_reply",
+  "language": "ms"
+ },
+ {
+  "id": 144,
+  "text": "Ini adalah balasan automatik. E-mel anda telah diterima dan akan dijawab dalam 3 hari bekerja.",
+  "expected_intent": "auto_reply",
+  "language": "ms"
+ },
+ {
+  "id": 145,
+  "text": "Saya sedang bercuti tahunan dan akan membalas selepas kembali.",
+  "expected_intent": "auto_reply",
+  "language": "ms"
+ },
+ {
+  "id": 146,
+  "text": "Penghantaran gagal: peti mel penerima sudah penuh.",
+  "expected_intent": "auto_reply",
+  "language": "ms"
+ },
+ {
+  "id": 147,
+  "text": "Peti mel ini tidak dipantau. Sila jangan balas e-mel ini.",
+  "expected_intent": "auto_reply",
+  "language": "ms"
+ },
+ {
+  "id": 148,
+  "text": "Balasan automatik: Saya bertugas di luar sehingga Rabu depan. Untuk hal segera, hubungi pembantu saya.",
+  "expected_intent": "auto_reply",
+  "language": "ms"
+ },
+ {
+  "id": 149,
+  "text": "Di luar pejabat, kembali hari Isnin.",
+  "expected_intent": "auto_reply",
+  "language": "ms"
+ },
+ {
+  "id": 150,
+  "text": "Pejabat kami ditutup sempena cuti umum dan akan dibuka semula pada 2 Januari.",
+  "expected_intent": "auto_reply",
+  "language": "ms"
+ }
+]

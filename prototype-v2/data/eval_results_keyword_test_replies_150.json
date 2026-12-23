@@ -1,0 +1,181 @@
+{
+  "accuracy": 0.787,
+  "macro_f1": 0.793,
+  "per_intent": {
+    "renewal_agreement": {
+      "precision": 0.875,
+      "recall": 0.84,
+      "f1": 0.857,
+      "support": 25
+    },
+    "renewal_decline": {
+      "precision": 1.0,
+      "recall": 0.64,
+      "f1": 0.78,
+      "support": 25
+    },
+    "special_case_change": {
+      "precision": 0.92,
+      "recall": 0.92,
+      "f1": 0.92,
+      "support": 25
+    },
+    "special_case_query": {
+      "precision": 0.49,
+      "recall": 1.0,
+      "f1": 0.658,
+      "support": 25
+    },
+    "renewal_defer": {
+      "precision": 1.0,
+      "recall": 0.48,
+      "f1": 0.649,
+      "support": 25
+    },
+    "auto_reply": {
+      "precision": 0.955,
+      "recall": 0.84,
+      "f1": 0.894,
+      "support": 25
+    }
+  },
+  "confusion": {
+    "renewal_agreement": {
+      "renewal_agreement": 21,
+      "renewal_decline": 0,
+      "special_case_change": 0,
+      "special_case_query": 4,
+      "renewal_defer": 0,
+      "auto_reply": 0
+    },
+    "renewal_decline": {
+      "renewal_agreement": 3,
+      "renewal_decline": 16,
+      "special_case_change": 2,
+      "special_case_query": 4,
+      "renewal_defer": 0,
+      "auto_reply": 0
+    },
+    "special_case_change": {
+      "renewal_agreement": 0,
+      "renewal_decline": 0,
+      "special_case_change": 23,
+      "special_case_query": 2,
+      "renewal_defer": 0,
+      "auto_reply": 0
+    },
+    "special_case_query": {
+      "renewal_agreement": 0,
+      "renewal_decline": 0,
+      "special_case_change": 0,
+      "special_case_query": 25,
+      "renewal_defer": 0,
+      "auto_reply": 0
+    },
+    "renewal_defer": {
+      "renewal_agreement": 0,
+      "renewal_decline": 0,
+      "special_case_change": 0,
+      "special_case_query": 12,
+      "renewal_defer": 12,
+      "auto_reply": 1
+    },
+    "auto_reply": {
+      "renewal_agreement": 0,
+      "renewal_decline": 0,
+      "special_case_change": 0,
+      "special_case_query": 4,
+      "renewal_defer": 0,
+      "auto_reply": 21
+    }
+  },
+  "routing": {
+    "with_rules": {
+      "escalation_accuracy": 0.927,
+      "automatic_actions": 39,
+      "wrong_automatic_actions": 3,
+      "wrong_action_95ci": [
+        0.027,
+        0.203
+      ],
+      "clear_replies": 50,
+      "clear_replies_handled": 36
+    },
+    "without_rules": {
+      "escalation_accuracy": 0.927,
+      "automatic_actions": 39,
+      "wrong_automatic_actions": 3,
+      "wrong_action_95ci": [
+        0.027,
+        0.203
+      ],
+      "clear_replies": 50,
+      "clear_replies_handled": 36
+    },
+    "threshold_sweep_without_rules": {
+      "0": {
+        "escalation_accuracy": 0.933,
+        "automatic_actions": 40,
+        "wrong_automatic_actions": 3,
+        "wrong_action_95ci": [
+          0.026,
+          0.199
+        ],
+        "clear_replies": 50,
+        "clear_replies_handled": 37
+      },
+      "0.5": {
+        "escalation_accuracy": 0.933,
+        "automatic_actions": 40,
+        "wrong_automatic_actions": 3,
+        "wrong_action_95ci": [
+          0.026,
+          0.199
+        ],
+        "clear_replies": 50,
+        "clear_replies_handled": 37
+      },
+      "0.75": {
+        "escalation_accuracy": 0.927,
+        "automatic_actions": 39,
+        "wrong_automatic_actions": 3,
+        "wrong_action_95ci": [
+          0.027,
+          0.203
+        ],
+        "clear_replies": 50,
+        "clear_replies_handled": 36
+      },
+      "0.9": {
+        "escalation_accuracy": 0.667,
+        "automatic_actions": 0,
+        "wrong_automatic_actions": 0,
+        "wrong_action_95ci": null,
+        "clear_replies": 50,
+        "clear_replies_handled": 0
+      },
+      "0.95": {
+        "escalation_accuracy": 0.667,
+        "automatic_actions": 0,
+        "wrong_automatic_actions": 0,
+        "wrong_action_95ci": null,
+        "clear_replies": 50,
+        "clear_replies_handled": 0
+      },
+      "0.99": {
+        "escalation_accuracy": 0.667,
+        "automatic_actions": 0,
+        "wrong_automatic_actions": 0,
+        "wrong_action_95ci": null,
+        "clear_replies": 50,
+        "clear_replies_handled": 0
+      }
+    }
+  },
+  "no_match": 24,
+  "accuracy_by_language": {
+    "en": 0.741,
+    "ms": 0.771,
+    "zh": 0.854
+  }
+}

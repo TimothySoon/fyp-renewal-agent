@@ -1,0 +1,89 @@
+{
+  "with_rules": {
+    "escalation_accuracy": 0.98,
+    "automatic_actions": 47,
+    "wrong_automatic_actions": 0,
+    "wrong_action_95ci": [
+      0.0,
+      0.076
+    ],
+    "clear_replies": 50,
+    "clear_replies_handled": 47
+  },
+  "without_rules": {
+    "escalation_accuracy": 0.987,
+    "automatic_actions": 52,
+    "wrong_automatic_actions": 2,
+    "wrong_action_95ci": [
+      0.011,
+      0.13
+    ],
+    "clear_replies": 50,
+    "clear_replies_handled": 50
+  },
+  "threshold_sweep_without_rules": {
+    "0": {
+      "escalation_accuracy": 0.987,
+      "automatic_actions": 52,
+      "wrong_automatic_actions": 2,
+      "wrong_action_95ci": [
+        0.011,
+        0.13
+      ],
+      "clear_replies": 50,
+      "clear_replies_handled": 50
+    },
+    "0.5": {
+      "escalation_accuracy": 0.987,
+      "automatic_actions": 52,
+      "wrong_automatic_actions": 2,
+      "wrong_action_95ci": [
+        0.011,
+        0.13
+      ],
+      "clear_replies": 50,
+      "clear_replies_handled": 50
+    },
+    "0.75": {
+      "escalation_accuracy": 0.987,
+      "automatic_actions": 52,
+      "wrong_automatic_actions": 2,
+      "wrong_action_95ci": [
+        0.011,
+        0.13
+      ],
+      "clear_replies": 50,
+      "clear_replies_handled": 50
+    },
+    "0.9": {
+      "escalation_accuracy": 0.987,
+      "automatic_actions": 52,
+      "wrong_automatic_actions": 2,
+      "wrong_action_95ci": [
+        0.011,
+        0.13
+      ],
+      "clear_replies": 50,
+      "clear_replies_handled": 50
+    },
+    "0.95": {
+      "escalation_accuracy": 0.98,
+      "automatic_actions": 49,
+      "wrong_automatic_actions": 1,
+      "wrong_action_95ci": [
+        0.004,
+        0.107
+      ],
+      "clear_replies": 50,
+      "clear_replies_handled": 48
+    },
+    "0.99": {
+      "escalation_accuracy": 0.667,
+      "automatic_actions": 0,
+      "wrong_automatic_actions": 0,
+      "wrong_action_95ci": null,
+      "clear_replies": 50,
+      "clear_replies_handled": 0
+    }
+  }
+}

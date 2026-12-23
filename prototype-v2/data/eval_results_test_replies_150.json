@@ -1,0 +1,108 @@
+{
+  "accuracy": 0.92,
+  "macro_f1": 0.92,
+  "per_intent": {
+    "renewal_agreement": {
+      "precision": 0.962,
+      "recall": 1.0,
+      "f1": 0.98,
+      "support": 25
+    },
+    "renewal_decline": {
+      "precision": 0.962,
+      "recall": 1.0,
+      "f1": 0.98,
+      "support": 25
+    },
+    "special_case_change": {
+      "precision": 1.0,
+      "recall": 0.92,
+      "f1": 0.958,
+      "support": 25
+    },
+    "special_case_query": {
+      "precision": 0.957,
+      "recall": 0.88,
+      "f1": 0.917,
+      "support": 25
+    },
+    "renewal_defer": {
+      "precision": 0.735,
+      "recall": 1.0,
+      "f1": 0.847,
+      "support": 25
+    },
+    "auto_reply": {
+      "precision": 1.0,
+      "recall": 0.72,
+      "f1": 0.837,
+      "support": 25
+    }
+  },
+  "confusion": {
+    "renewal_agreement": {
+      "renewal_agreement": 25,
+      "renewal_decline": 0,
+      "special_case_change": 0,
+      "special_case_query": 0,
+      "renewal_defer": 0,
+      "auto_reply": 0
+    },
+    "renewal_decline": {
+      "renewal_agreement": 0,
+      "renewal_decline": 25,
+      "special_case_change": 0,
+      "special_case_query": 0,
+      "renewal_defer": 0,
+      "auto_reply": 0
+    },
+    "special_case_change": {
+      "renewal_agreement": 0,
+      "renewal_decline": 1,
+      "special_case_change": 23,
+      "special_case_query": 1,
+      "renewal_defer": 0,
+      "auto_reply": 0
+    },
+    "special_case_query": {
+      "renewal_agreement": 1,
+      "renewal_decline": 0,
+      "special_case_change": 0,
+      "special_case_query": 22,
+      "renewal_defer": 2,
+      "auto_reply": 0
+    },
+    "renewal_defer": {
+      "renewal_agreement": 0,
+      "renewal_decline": 0,
+      "special_case_change": 0,
+      "special_case_query": 0,
+      "renewal_defer": 25,
+      "auto_reply": 0
+    },
+    "auto_reply": {
+      "renewal_agreement": 0,
+      "renewal_decline": 0,
+      "special_case_change": 0,
+      "special_case_query": 0,
+      "renewal_defer": 7,
+      "auto_reply": 18
+    }
+  },
+  "escalation_accuracy": 0.987,
+  "low_confidence": 1,
+  "n": 150,
+  "test_set": "test_replies_150.json",
+  "threshold": 0.75,
+  "model": "modal/qwen3.5-4b",
+  "keyword_fallbacks": 0,
+  "valid": true,
+  "mean_seconds_per_reply": 6.84,
+  "total_seconds": 1026.2,
+  "run_at": "2026-12-18T13:02:38",
+  "accuracy_by_language": {
+    "en": 0.963,
+    "zh": 0.917,
+    "ms": 0.875
+  }
+}
