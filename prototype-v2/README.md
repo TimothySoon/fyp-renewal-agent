@@ -1,7 +1,8 @@
 # Renewal Agent Prototype v2
 
 An agent-based workflow that automates insurance policy renewal for a Malaysian insurance agency.
-All data is fake, and no real email is sent.
+Clients and replies are made up. Policy records are anonymised and are not in this repo.
+By default, no real email is sent. The optional Gmail mode sends only to your own test inbox.
 
 This version was developed on a local PC from November to December 2026. It was uploaded to GitHub in stages in December 2026.
 
